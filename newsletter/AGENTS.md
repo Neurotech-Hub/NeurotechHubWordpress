@@ -2,7 +2,7 @@
 
 Ground rules for drafting the monthly newsletter in this folder and pasting it into Mailchimp.
 
-**Latest full issue:** `202611/2026-11-the-ambidextrous-mind.html`. Use it as the working reference for layout, components and tone.
+**Latest full issue:** `202611/2026-11-the-ambidextrous-mind.html`. Use it as the working reference for layout, components and tone. The December issue (`202612/2026-12-scientific-horsepower.html`) adds the patterns listed under "December patterns" below.
 
 **Earlier reference:** `2026-10-curiosity-is-a-skill.html` (root). Keep past issues in the repo for content and style reference; do not delete them after sending.
 
@@ -131,3 +131,12 @@ Centered white masthead. Do not use a black or full-bleed red header, and no ful
 - One job per section: eyebrow, one headline, short supporting copy, then media.
 - Prefer whitespace and short accent rules over boxes and full-width hairlines. Cards are for a primary call to action, not every section.
 - Character comes from the serif titles, the red italic accent, the brain mark in the masthead, and a crafted sign-off—not from WashU header chrome or dark bands.
+- **Vary the rhythm, keep it human.** Avoid stacking the same heading, paragraphs, full-width image, caption block section after section. Mix floats, image pairs, compact rows and the occasional full-width hero. Lead with a short hook or a concrete outcome, and keep captions short and candid. Too much polish makes people skim.
+
+### December patterns
+
+- **Section headings.** Eyebrow-only: a short striped bar (`48×4px`, `repeating-linear-gradient(135deg, #a51417 0 6px, #234b35 6px 12px)` with a `#a51417` fallback) above a red uppercase sans `h2` at 13px. Seasonal stripes are optional; plain red works the rest of the year. Sections use `52px` top padding; subsections are separated by a `40px` spacer.
+- **Float with caption.** Wrap the image and caption in a right-aligned table (`align="right"`, `float:right`, `margin:4px 0 16px 24px`) so the copy wraps; clear after the wrapped paragraphs. Give the table a class that unfloats it to full width on phones.
+- **Related links in captions.** When a secondary link belongs to an image, put it at the end of that image's caption rather than adding a separate button (for example, the FED4 field-test caption links to the 3D smoothing blog post).
+- **Get in touch.** One plain text CTA per issue where it fits naturally: `Have a problem that needs solving? Get in touch →` linking to `https://neurotechhub.wustl.edu/contact/#get-in-touch`. Don't promise a specific deliverable.
+- **Links.** Every `<a>` gets `target="_blank"`.
